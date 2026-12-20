@@ -6,6 +6,14 @@ function Books() {
       <span className="code-help">{"<Books_2026>"}</span>
       <div className="books-list">
         <Book
+          title="Les Mille et Une Nuits"
+          kind="Classic"
+          language="french"
+          date="december 2026"
+          link="https://www.goodreads.com/book/show/32438287-les-milles-et-une-nuits-tome-1-of-12"
+          cover="/images/les-mille-et-une-nuits.jpg"
+        />
+        <Book
           title="Assad or We Burn the Country"
           kind="History, politics"
           language="english"
